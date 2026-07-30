@@ -1,49 +1,53 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\",
+  "WorkspaceRootPath": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\20260724\\taskmanagementsystemapi\\taskmanagementsystem.api\\dto\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\dto\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\20260724\\taskmanagementsystemapi\\taskmanagementsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\20260724\\taskmanagementsystemapi\\taskmanagementsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\20260724\\taskmanagementsystemapi\\taskmanagementsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\20260724\\taskmanagementsystemapi\\taskmanagementsystem.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\20260724\\taskmanagementsystemapi\\taskmanagementsystem.api\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\20260724\\taskmanagementsystemapi\\taskmanagementsystem.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\30072026\\taskmanagementsystemapi\\taskmanagementsystem.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\20260724\\taskmanagementsystemapi\\taskmanagementsystem.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\30072026\\taskmanagementsystemapi\\taskmanagementsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\30072026\\taskmanagementsystemapi\\taskmanagementsystem.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\30072026\\taskmanagementsystemapi\\taskmanagementsystem.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\20260724\\taskmanagementsystemapi\\taskmanagementsystem.api\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\30072026\\taskmanagementsystemapi\\taskmanagementsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\30072026\\taskmanagementsystemapi\\taskmanagementsystem.api\\dto\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\dto\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\30072026\\taskmanagementsystemapi\\taskmanagementsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\30072026\\taskmanagementsystemapi\\taskmanagementsystem.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\30072026\\taskmanagementsystemapi\\taskmanagementsystem.api\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\30072026\\taskmanagementsystemapi\\taskmanagementsystem.api\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\20260724\\taskmanagementsystemapi\\taskmanagementsystem.api\\migrations\\20260720102356_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\30072026\\taskmanagementsystemapi\\taskmanagementsystem.api\\migrations\\20260720102356_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\migrations\\20260720102356_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\20260724\\taskmanagementsystemapi\\taskmanagementsystem.api\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|c:\\users\\muthwa ni\\documents\\first documents\\practicalassessment\\30072026\\taskmanagementsystemapi\\taskmanagementsystem.api\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{857C5BAD-81DC-FA4A-3792-2B759C1CECEB}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -54,41 +58,67 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "TaskManagementSystem.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\appsettings.Development.json",
+              "RelativeToolTip": "TaskManagementSystem.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-30T06:09:18.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Controllers\\AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "TaskManagementSystem.API\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Controllers\\AuthController.cs",
               "RelativeToolTip": "TaskManagementSystem.API\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAYwFQAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-24T20:26:34.061Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "TaskDto.cs",
-              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\DTO\\TaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\DTO\\TaskDto.cs",
               "RelativeDocumentMoniker": "TaskManagementSystem.API\\DTO\\TaskDto.cs",
-              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\DTO\\TaskDto.cs",
+              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\DTO\\TaskDto.cs",
               "RelativeToolTip": "TaskManagementSystem.API\\DTO\\TaskDto.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAADwvwsAAAALAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-20T12:16:30.011Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.API\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Services\\TokenService.cs",
+              "RelativeToolTip": "TaskManagementSystem.API\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T10:31:07.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\appsettings.json",
               "RelativeDocumentMoniker": "TaskManagementSystem.API\\appsettings.json",
-              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\appsettings.json",
               "RelativeToolTip": "TaskManagementSystem.API\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -97,75 +127,60 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Program.cs",
-              "RelativeDocumentMoniker": "TaskManagementSystem.API\\Program.cs",
-              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Program.cs",
-              "RelativeToolTip": "TaskManagementSystem.API\\Program.cs",
-              "ViewState": "AgIAAG0AAAAAAAAAAAAYwHQAAAAXAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.API\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "TaskManagementSystem.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwBEAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-20T08:59:40.321Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-20T09:02:46.728Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "TokenService.cs",
-              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Services\\TokenService.cs",
-              "RelativeDocumentMoniker": "TaskManagementSystem.API\\Services\\TokenService.cs",
-              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Services\\TokenService.cs",
-              "RelativeToolTip": "TaskManagementSystem.API\\Services\\TokenService.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAABsAAAAYAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Program.cs",
+              "RelativeToolTip": "TaskManagementSystem.API\\Program.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAYwHQAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-20T10:31:07.234Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-20T08:59:40.321Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "TaskManagementSystem.API\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "TaskManagementSystem.API\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAIwBEAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-20T09:02:46.728Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 3,
               "Title": "TasksController.cs",
-              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Controllers\\TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Controllers\\TasksController.cs",
               "RelativeDocumentMoniker": "TaskManagementSystem.API\\Controllers\\TasksController.cs",
-              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Controllers\\TasksController.cs",
               "RelativeToolTip": "TaskManagementSystem.API\\Controllers\\TasksController.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-20T12:48:43.072Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "LoginDto.cs",
-              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\DTO\\LoginDto.cs",
-              "RelativeDocumentMoniker": "TaskManagementSystem.API\\DTO\\LoginDto.cs",
-              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\DTO\\LoginDto.cs",
-              "RelativeToolTip": "TaskManagementSystem.API\\DTO\\LoginDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-20T10:29:56.179Z",
+              "WhenOpened": "2026-07-20T12:48:43.072Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\DTO\\LoginDto.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.API\\DTO\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\DTO\\LoginDto.cs",
+              "RelativeToolTip": "TaskManagementSystem.API\\DTO\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T10:29:56.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "RegisterDto.cs",
-              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\DTO\\RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\DTO\\RegisterDto.cs",
               "RelativeDocumentMoniker": "TaskManagementSystem.API\\DTO\\RegisterDto.cs",
-              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\DTO\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\DTO\\RegisterDto.cs",
               "RelativeToolTip": "TaskManagementSystem.API\\DTO\\RegisterDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -173,11 +188,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "20260720102356_InitialCreate.cs",
-              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Migrations\\20260720102356_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Migrations\\20260720102356_InitialCreate.cs",
               "RelativeDocumentMoniker": "TaskManagementSystem.API\\Migrations\\20260720102356_InitialCreate.cs",
-              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Migrations\\20260720102356_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Migrations\\20260720102356_InitialCreate.cs",
               "RelativeToolTip": "TaskManagementSystem.API\\Migrations\\20260720102356_InitialCreate.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -185,11 +200,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "Users.cs",
-              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Models\\Users.cs",
+              "DocumentMoniker": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Models\\Users.cs",
               "RelativeDocumentMoniker": "TaskManagementSystem.API\\Models\\Users.cs",
-              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\20260724\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Models\\Users.cs",
+              "ToolTip": "C:\\Users\\Muthwa NI\\Documents\\First Documents\\PracticalAssessment\\30072026\\TaskManagementSystemAPI\\TaskManagementSystem.API\\Models\\Users.cs",
               "RelativeToolTip": "TaskManagementSystem.API\\Models\\Users.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAcwBYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
