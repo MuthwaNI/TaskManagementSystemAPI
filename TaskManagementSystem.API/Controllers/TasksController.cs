@@ -3,7 +3,6 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using System.Security.Claims;
 using TaskManagementSystem.API.Data;
-using TaskManagementSystem.API.DTO.TaskManagementSystem.API.DTOs;
 using TaskManagementSystem.API.DTOs;
 using TaskManagementSystem.API.Models;
 

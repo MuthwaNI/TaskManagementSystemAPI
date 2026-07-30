@@ -1,6 +1,5 @@
-﻿namespace TaskManagementSystem.API.DTO
-{
-    using System.ComponentModel.DataAnnotations;
+﻿
+   using System.ComponentModel.DataAnnotations;
 
     namespace TaskManagementSystem.API.DTOs
     {
@@ -15,5 +14,5 @@
 
             
         }
-    }
+    
 }
