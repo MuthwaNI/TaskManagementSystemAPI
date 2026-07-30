@@ -9,7 +9,7 @@ using TaskManagementSystem.API.Services;
 
 namespace TaskManagementSystem.API.Controllers
 {
-    [Authorize]
+
     [ApiController]
     [Route("api/[controller]")]
     public class AuthController : ControllerBase
